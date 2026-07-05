@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fame Forensics"
+  short_description: "Forensic audits for celebrity and entertainment IP empires"
+  default_prompt: "Use $fame-forensics to analyze Taylor Swift as a cold commercial project audit."
